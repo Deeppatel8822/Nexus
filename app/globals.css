@@ -575,3 +575,9 @@ footer{background:var(--ink);color:#888;padding:52px 48px 24px}.foot-grid{displa
 .hero .hero-product-picture .hero-bg-image{position:static;display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:contain;object-position:center;border-radius:16px;box-shadow:0 16px 42px rgba(20,55,95,.13);}
 .hero:has(.hero-product-picture) .hero-inner{grid-column:1;grid-row:1;min-width:0;max-width:100%;padding-bottom:0;}
 @media(max-width:900px){.hero:has(.hero-product-picture){grid-template-columns:minmax(0,1fr);gap:24px;}.hero:has(.hero-product-picture) .hero-inner{grid-column:1;grid-row:1;}.hero .hero-product-picture{grid-column:1;grid-row:2;}.hero .hero-product-picture .hero-bg-image{border-radius:12px;}}
+
+/* Self-hosted, lightweight catalogue photography. */
+.catalog-card-image{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#f1e9db}
+.catalog-hero-photo{grid-column:1/-1;margin:0;min-width:0}
+.catalog-hero-image{display:block;width:100%;height:auto;max-height:280px;aspect-ratio:3/2;object-fit:cover;border-radius:8px;background:#f1e9db}
+.catalog-hero-photo figcaption{margin-top:5px;color:rgba(255,255,255,.86);font-size:11px;text-align:right}
