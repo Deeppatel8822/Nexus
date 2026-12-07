@@ -581,3 +581,5 @@ footer{background:var(--ink);color:#888;padding:52px 48px 24px}.foot-grid{displa
 .catalog-hero-photo{grid-column:1/-1;margin:0;min-width:0}
 .catalog-hero-image{display:block;width:100%;height:auto;max-height:280px;aspect-ratio:3/2;object-fit:cover;border-radius:8px;background:#f1e9db}
 .catalog-hero-photo figcaption{margin-top:5px;color:rgba(255,255,255,.86);font-size:11px;text-align:right}
+.packaging-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:680px}
+@media(max-width:560px){.packaging-product-grid{grid-template-columns:minmax(0,1fr)}}
