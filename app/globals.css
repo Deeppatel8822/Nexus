@@ -583,3 +583,21 @@ footer{background:var(--ink);color:#888;padding:52px 48px 24px}.foot-grid{displa
 .catalog-hero-photo figcaption{margin-top:5px;color:rgba(255,255,255,.86);font-size:11px;text-align:right}
 .packaging-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:680px}
 @media(max-width:560px){.packaging-product-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Homepage export showcase */
+.export-showcase .sec-hdr { max-width: 880px; margin-right: auto; margin-left: auto; }
+.export-showcase .export-showcase-value { max-width: 760px; margin: 0.65rem auto 0; }
+.export-showcase-grid { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 18px; max-width: 1120px; margin: 0 auto; }
+.export-showcase-card { min-width: 0; margin: 0; border: 1px solid var(--border); background: #fff; border-radius: 14px; overflow: hidden; }
+.export-showcase-media { display: grid; place-items: center; height: clamp(240px, 27vw, 350px); background: #e5ded0; }
+.export-showcase-cartons { background: #d8c7b3; }
+.export-showcase-pickup { background: #14283a; }
+.export-showcase-media img, .export-showcase-media video { display: block; width: 100%; height: 100%; min-width: 0; min-height: 0; object-fit: contain; }
+.export-showcase-card figcaption { padding: 15px 18px 18px; }
+.export-showcase-card figcaption strong, .export-showcase-card figcaption span { display: block; }
+.export-showcase-card figcaption span { margin-top: 4px; font-size: 0.875rem; color: var(--muted); }
+.export-showcase-cta { text-align: center; margin-top: 26px; }
+@media (max-width: 740px) {
+  .export-showcase-grid { grid-template-columns: minmax(0, 1fr); max-width: 430px; }
+  .export-showcase-media { height: clamp(260px, 80vw, 340px); }
+}
